@@ -1,1 +1,0 @@
-**passer**是一个[yuque](https://www.yuque.com/)平台开放API实现的发行库。
